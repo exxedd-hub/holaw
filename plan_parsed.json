@@ -1,0 +1,109 @@
+{
+  "objetivos": [
+    "Python",
+    "NLP"
+  ],
+  "tecnologías": [
+    "Deep Learning",
+    "PyTorch"
+  ],
+  "componentes": [
+    "Modelos de machine learning",
+    "Pre procesamiento de texto"
+  ],
+  "requerimientos": [
+    "Obtener datos de alta calidad",
+    "Análisis exploratory de datos"
+  ],
+  "plataforma": "",
+  "nombre": "",
+  "entrevista_respuestas": [
+    {
+      "pregunta": "Python",
+      "respuesta": "si"
+    },
+    {
+      "pregunta": "NLP",
+      "respuesta": "no"
+    },
+    {
+      "pregunta": "¿Se utilizará IA en el proyecto? Describe el alcance previsto.",
+      "respuesta": "no"
+    },
+    {
+      "pregunta": "¿El proyecto requiere documentación?",
+      "respuesta": "no"
+    }
+  ],
+  "tipo_proyecto": "script",
+  "usar_ia": false,
+  "stack_opciones": [
+    {
+      "nombre": "Flask",
+      "descripcion": "Frontend framework using Python.",
+      "backend": "FastAPI",
+      "frontend": "Flask",
+      "cuando_usarlo": "Para implementar el proyecto con una interface web moderna y equilbria entre performance y coste.",
+      "pros": [
+        "Python para su frontend, PyTorch para procesamiento de texto si es necesario."
+      ],
+      "contras": [
+        "No se debe usar PyTorch en el backend."
+      ]
+    },
+    {
+      "nombre": "FastAPI",
+      "descripcion": "Backend framework utilizing Python.",
+      "backend": "FastAPI",
+      "frontend": "",
+      "cuando_usarlo": "Para implementar el proyecto con una interfaz moderna y eficiente.",
+      "pros": [],
+      "contras": []
+    },
+    {
+      "nombre": "PyTorch",
+      "descripcion": "Backend using PyTorch for numerical computations.",
+      "backend": "PyTorch",
+      "frontend": "Flask",
+      "cuando_usarlo": "Para implementar el proyecto con un entorno de desarrollo eficiente.",
+      "pros": [],
+      "contras": []
+    },
+    {
+      "nombre": "Flask",
+      "descripcion": "Frontend framework using Python.",
+      "backend": "FastAPI",
+      "frontend": "Flask",
+      "cuando_usarlo": "Para implementar el proyecto con una interfaz moderna y equilibrio entre performance and cost.",
+      "pros": [],
+      "contras": []
+    },
+    {
+      "nombre": "PyTorch",
+      "descripcion": "Backend using PyTorch for deep learning.",
+      "backend": "PyTorch",
+      "frontend": "",
+      "cuando_usarlo": "Para implementar el proyecto con un entorno de desarrollo eficiente.",
+      "pros": [],
+      "contras": []
+    },
+    {
+      "nombre": "Opción 6",
+      "descripcion": "",
+      "backend": "",
+      "frontend": "",
+      "cuando_usarlo": "",
+      "pros": [],
+      "contras": []
+    }
+  ],
+  "stack_seleccionado": {
+    "nombre": "FastAPI",
+    "descripcion": "Backend framework utilizing Python.",
+    "backend": "FastAPI",
+    "frontend": "",
+    "cuando_usarlo": "Para implementar el proyecto con una interfaz moderna y eficiente.",
+    "pros": [],
+    "contras": []
+  }
+}

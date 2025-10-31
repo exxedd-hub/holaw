@@ -1,0 +1,7 @@
+✗ test fail
+  - /home/raul/agentes/projects/python/src/app/main.py:   File "/home/raul/agentes/projects/python/src/app/main.py", line 3
+    Esta es una prueba para el agente.
+         ^^
+SyntaxError: invalid syntax
+
+✓ test ok
